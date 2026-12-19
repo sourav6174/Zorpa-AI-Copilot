@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Zorpa | AI Recruiter Copilot</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css" />
+</head>
+
+<body>
+    <div class="app-shell">
+        <aside class="sidebar" id="sidebar">
+            <a class="brand" href="#" aria-label="Zorpa home">
+                <span class="brand-mark">z</span><span>zorpa<span class="brand-ai">.ai</span></span>
+            </a>
+            <div class="workspace-label">WORKSPACE</div>
+            <div class="workspace-switch"><span class="workspace-avatar">N</span><span><b>Northstar Hiring</b><small>Recruitment workspace</small></span><span class="chevron">⌄</span></div>
+            <nav class="nav">
+                <div class="nav-label">RECRUITMENT</div>
+                <button class="nav-item active" data-page="overview"><span>▦</span> Overview</button>
+                <button class="nav-item" data-page="applications"><span>♙</span> Applications <em>24</em></button>
+                <button class="nav-item" data-page="jobs"><span>▤</span> Job openings</button>
+                <button class="nav-item" data-page="scheduling"><span>◷</span> Interview scheduling</button>
+                <div class="nav-label nav-gap">AI WORKSPACE</div>
+                <button class="nav-item" data-page="insights"><span>✧</span> AI suggestions</button>
+                <button class="nav-item" data-page="feedback"><span>↗</span> Recruiter feedback</button>
+                <div class="nav-label nav-gap">WORKFLOW & GOVERNANCE</div>
+                <button class="nav-item" data-page="communications"><span>✉</span> Candidate updates</button>
+                <button class="nav-item" data-page="activity"><span>◷</span> Activity log</button>
+            </nav>
+            <div class="sidebar-bottom">
+                <div class="help-card">
+                    <div class="help-icon">?</div><b>Need a hand?</b>
+                    <p>Explore how the AI Copilot works.</p><a href="#" id="helpLink">View guide ↗</a>
+                </div>
+                <div class="profile">
+                    <div class="profile-avatar">SP</div>
+                    <div><b>Sourav Pati</b><small>Lead Recruiter</small></div><span class="more">•••</span>
+                </div>
+            </div>
+        </aside>
+
+        <main class="main">
+            <header class="topbar">
+                <button class="mobile-menu" id="mobileMenu">☰</button>
+                <div class="breadcrumbs">Workspace <span>/</span> <b id="crumb">Overview</b></div>
+                <div class="top-actions">
+                    <div class="theme-control"><span class="theme-label">Appearance</span><select id="themeSelect" aria-label="Choose appearance">
+                            <option value="system">System</option>
+                            <option value="light">Light</option>
+                            <option value="dark">Dark</option>
+                        </select></div><button class="icon-btn" title="Notifications">♧<b class="notification-dot"></b></button>
+                    <div class="top-avatar">SP</div>
+                </div>
+            </header>
+
+            <section class="page active-page" id="page-overview">
+                <div class="page-heading">
+                    <div>
+                        <div class="eyebrow">FRIDAY, 18 DECEMBER 2026</div>
+                        <h1>Good morning, Sourav <span class="wave">✦</span></h1>
+                        <p>Here's what's happening across your recruitment pipeline today.</p>
+                    </div><button class="primary-btn" data-goto="applications">＋ Review applications</button>
+                </div>
+                <div class="metric-grid">
+                    <div class="metric-card">
+                        <div class="metric-top"><span>Open applications</span><span class="metric-icon blue">♙</span></div><strong>1,030</strong><small><b class="positive">↑ 12.8%</b> vs. last month</small>
+                    </div>
+                    <div class="metric-card">
+                        <div class="metric-top"><span>Need your review</span><span class="metric-icon violet">✧</span></div><strong>24</strong><small>AI suggestions awaiting approval</small>
+                    </div>
+                    <div class="metric-card">
+                        <div class="metric-top"><span>Interviews this week</span><span class="metric-icon orange">◷</span></div><strong>18</strong><small>Across 6 active job openings</small>
+                    </div>
+                    <div class="metric-card">
+                        <div class="metric-top"><span>Candidate updates sent</span><span class="metric-icon green">↗</span></div><strong>86%</strong><small><b class="positive">↑ 9%</b> response coverage</small>
+                    </div>
+                </div>
+                <div class="content-grid">
+                    <section class="panel pipeline-panel">
+                        <div class="panel-heading">
+                            <div>
+                                <h2>Recruitment pipeline</h2>
+                                <p>Candidate movement across active openings</p>
+                            </div><button class="text-btn" data-goto="applications">View applications →</button>
+                        </div>
+                        <div class="pipeline-stats">
+                            <div><span class="dot dot-blue"></span><b>1,030</b><small>Applications</small></div>
+                            <div><span class="dot dot-violet"></span><b>155</b><small>AI suggestions</small></div>
+                            <div><span class="dot dot-green"></span><b>106</b><small>Recruiter accepted</small></div>
+                            <div><span class="dot dot-orange"></span><b>18</b><small>Interviews scheduled</small></div>
+                        </div>
+                        <div class="bar-chart">
+                            <div class="bar-row"><span>Inside Sales Executive</span>
+                                <div class="bar-track"><i style="width:100%"></i></div><b>600</b>
+                            </div>
+                            <div class="bar-row"><span>Backend Developer</span>
+                                <div class="bar-track"><i style="width:46.7%"></i></div><b>280</b>
+                            </div>
+                            <div class="bar-row"><span>Regional Sales Manager</span>
+                                <div class="bar-track"><i style="width:25%"></i></div><b>150</b>
+                            </div>
+                        </div>
+                    </section>
+                    <section class="panel copilot-panel">
+                        <div class="panel-heading">
+                            <div><span class="ai-tag">✧ AI COPILOT</span>
+                                <h2>Your daily briefing</h2>
+                                <p>Signals that may need your attention</p>
+                            </div><span class="sparkle">✧</span>
+                        </div>
+                        <div class="briefing-item"><span class="brief-icon amber">!</span>
+                            <div><b>9 suggestions need review</b>
+                                <p>Backend Developer has the most pending suggestions.</p>
+                            </div>
+                        </div>
+                        <div class="briefing-item"><span class="brief-icon blue">◷</span>
+                            <div><b>3 interviews need confirmation</b>
+                                <p>Candidate availability is not yet confirmed.</p>
+                            </div>
+                        </div>
+                        <div class="briefing-item"><span class="brief-icon green">✓</span>
+                            <div><b>Candidate updates are improving</b>
+                                <p>86% of applicants have received a status update.</p>
+                            </div>
+                        </div>
+                        <button class="secondary-btn full-btn" data-goto="insights">Review AI suggestions</button>
+                    </section>
+                </div>
+                <section class="panel analytics-panel">
+                    <div class="panel-heading">
+                        <div>
+                            <h2>Recruitment performance</h2>
+                            <p>Operational signals from the case-study baseline</p>
+                        </div><span class="muted">Illustrative baseline</span>
+                    </div>
+                    <div class="analytics-grid">
+                        <div class="analytics-stat"><span>AI suggestion agreement</span><strong>68.4%</strong><small>106 accepted out of 155 suggestions</small></div>
+                        <div class="analytics-stat"><span>Candidate response rate</span><strong>18–41%</strong><small>Varies by role and outreach</small></div>
+                        <div class="analytics-stat"><span>Phone-screen no-show rate</span><strong>24%</strong><small>Scheduled screens</small></div>
+                        <div class="analytics-stat"><span>Weekly CV screening</span><strong>13 hrs</strong><small>Recruiter time baseline</small></div>
+                    </div>
+                    <p class="analytics-note">These are case-study figures, not live system measurements. Backend integration will replace them with calculated metrics.</p>
+                </section>
+                <section class="panel table-panel">
+                    <div class="panel-heading">
+                        <div>
+                            <h2>Priority applications</h2>
+                            <p>Review AI suggestions before taking action</p>
+                        </div><button class="text-btn" data-goto="applications">View all →</button>
+                    </div>
+                    <div id="overviewCandidates"></div>
+                </section>
+                <div class="footnote"><span class="shield">⬡</span> AI suggestions are advisory only. No candidate is rejected, ranked or advanced without recruiter action.</div>
+            </section>
+
+            <section class="page" id="page-applications">
+                <div class="page-heading">
+                    <div>
+                        <div class="eyebrow">RECRUITMENT / APPLICATIONS</div>
+                        <h1>Applications</h1>
+                        <p>Review candidate profiles and evidence-backed AI suggestions.</p>
+                    </div><button class="secondary-btn" id="exportBtn">↓ Export view</button>
+                </div>
+                <div class="filter-row">
+                    <div class="search-wrap"><span>⌕</span><input id="searchInput" placeholder="Search candidate ID, skills or role..." /></div><select id="roleFilter">
+                        <option value="all">All roles</option>
+                        <option>Backend Developer</option>
+                        <option>Inside Sales Executive</option>
+                        <option>Regional Sales Manager</option>
+                    </select><select id="statusFilter">
+                        <option value="all">All statuses</option>
+                        <option value="Suggested">Suggested</option>
+                        <option value="Needs review">Needs review</option>
+                        <option value="Accepted">Accepted</option>
+                        <option value="Removed">Removed</option>
+                    </select><select id="experienceFilter">
+                        <option value="all">Any experience</option>
+                        <option value="0-2">0–2 years</option>
+                        <option value="2-5">2–5 years</option>
+                        <option value="5+">5+ years</option>
+                    </select>
+                </div>
+                <div class="panel table-panel">
+                    <div class="table-toolbar">
+                        <div><b id="resultCount">6 applications</b><span class="muted"> · AI suggestions require your review</span></div><span class="muted">Fictional demo profiles</span>
+                    </div>
+                    <div id="applicationsTable"></div>
+                </div>
+            </section>
+
+            <section class="page" id="page-jobs">
+                <div class="page-heading">
+                    <div>
+                        <div class="eyebrow">RECRUITMENT</div>
+                        <h1>Job openings</h1>
+                        <p>Track applications across your active roles.</p>
+                    </div><button class="primary-btn" id="newJobBtn">＋ Create job</button>
+                </div>
+                <div class="job-grid" id="jobGrid"></div>
+            </section>
+
+            <section class="page" id="page-scheduling">
+                <div class="page-heading">
+                    <div>
+                        <div class="eyebrow">RECRUITMENT / COORDINATION</div>
+                        <h1>Interview scheduling</h1>
+                        <p>Review proposed slots and coordinate candidate availability.</p>
+                    </div><span class="status-chip">Human approval required</span>
+                </div>
+                <div class="content-grid">
+                    <section class="panel">
+                        <div class="panel-heading">
+                            <div>
+                                <h2>Pending coordination</h2>
+                                <p>AI-prepared suggestions awaiting recruiter action</p>
+                            </div>
+                        </div>
+                        <div id="scheduleList"></div>
+                    </section>
+                    <section class="panel">
+                        <div class="panel-heading">
+                            <div>
+                                <h2>Scheduling principles</h2>
+                                <p>What the copilot can and cannot do</p>
+                            </div>
+                        </div>
+                        <div class="policy-list">
+                            <p><span class="check">✓</span> Check available calendar slots</p>
+                            <p><span class="check">✓</span> Draft invitations and reminders</p>
+                            <p><span class="check">✓</span> Suggest alternative timings</p>
+                            <p><span class="cross">×</span> Advance a candidate without approval</p>
+                            <p><span class="cross">×</span> Send sensitive outcome messages autonomously</p>
+                        </div>
+                    </section>
+                </div>
+            </section>
+
+            <section class="page" id="page-insights">
+                <div class="page-heading">
+                    <div>
+                        <div class="eyebrow">AI WORKSPACE</div>
+                        <h1>AI suggestions</h1>
+                        <p>Evidence-backed suggestions. You make the decision.</p>
+                    </div><span class="ai-tag large">✧ HUMAN-IN-THE-LOOP</span>
+                </div>
+                <div class="insight-banner">
+                    <div class="banner-icon">✧</div>
+                    <div><b>AI is an assistant, not a decision-maker.</b>
+                        <p>Suggestions are based on job requirements and candidate evidence. Review the explanation and make the final decision.</p>
+                    </div>
+                </div>
+                <div id="insightCards" class="insight-list"></div>
+            </section>
+
+            <section class="page" id="page-feedback">
+                <div class="page-heading">
+                    <div>
+                        <div class="eyebrow">AI WORKSPACE / CONTINUOUS IMPROVEMENT</div>
+                        <h1>Recruiter feedback</h1>
+                        <p>Capture corrections and context to improve future suggestions.</p>
+                    </div><span class="ai-tag large">✧ FEEDBACK LOOP</span>
+                </div>
+                <div class="content-grid">
+                    <section class="panel feedback-form">
+                        <h2>Share feedback</h2>
+                        <p>Tell us why a suggestion was useful or inaccurate. Feedback is reviewed before it informs future matching guidance.</p><label>Candidate ID</label><select id="feedbackCandidate"></select><label>Feedback type</label><select id="feedbackType">
+                            <option>AI suggestion was inaccurate</option>
+                            <option>AI missed relevant experience</option>
+                            <option>Explanation was unclear</option>
+                            <option>Useful suggestion</option>
+                            <option>Potential bias or proxy detected</option>
+                        </select><label>What should the copilot learn from this?</label><textarea id="feedbackText" placeholder="Example: The candidate's short stints were fixed-term contracts, not frequent job changes."></textarea><label>Role context</label><select id="feedbackRole">
+                            <option>Backend Developer</option>
+                            <option>Inside Sales Executive</option>
+                            <option>Regional Sales Manager</option>
+                        </select><button class="primary-btn" id="submitFeedback">Submit feedback</button>
+                        <div class="form-note">Do not enter candidate phone numbers, emails, addresses or other unnecessary personal information.</div>
+                    </section>
+                    <section class="panel">
+                        <h2>How feedback improves the system</h2>
+                        <p class="muted">Proposed future backend architecture</p>
+                        <div class="feedback-flow">
+                            <div><b>01 · Recruiter correction</b><small>Reason and role context captured</small></div><i>↓</i>
+                            <div><b>02 · Privacy and quality checks</b><small>PII removal, duplicate checks and bias review</small></div><i>↓</i>
+                            <div><b>03 · Vector database</b><small>Approved feedback stored as searchable embeddings</small></div><i>↓</i>
+                            <div><b>04 · RAG retrieval</b><small>Relevant guidance retrieved for similar future roles</small></div><i>↓</i>
+                            <div><b>05 · Better explanation</b><small>AI uses context; recruiter still decides</small></div>
+                        </div>
+                        <div class="callout">Feedback is not automatic model training. Changes to matching policy require review, testing and version control.</div>
+                    </section>
+                </div>
+                <section class="panel table-panel">
+                    <div class="panel-heading">
+                        <div>
+                            <h2>Recent feedback</h2>
+                            <p>Locally captured demo feedback</p>
+                        </div><span class="muted">Prototype data only</span>
+                    </div>
+                    <div id="feedbackHistory"></div>
+                </section>
+            </section>
+
+            <section class="page" id="page-communications">
+                <div class="page-heading">
+                    <div>
+                        <div class="eyebrow">RECRUITMENT / CANDIDATE EXPERIENCE</div>
+                        <h1>Candidate updates</h1>
+                        <p>Prepare clear, timely candidate communication. Recruiters approve every message before it is sent.</p>
+                    </div><span class="status-chip">Human approval required</span>
+                </div>
+                <div class="content-grid communication-grid">
+                    <section class="panel feedback-form">
+                        <h2>Draft a candidate update</h2>
+                        <p class="muted">Choose a template and review the message before sending.</p>
+                        <label for="messageCandidate">Candidate</label><select id="messageCandidate"></select>
+                        <label for="messageType">Message purpose</label>
+                        <select id="messageType">
+                            <option value="application">Application acknowledgement</option>
+                            <option value="screen">Phone-screen invitation</option>
+                            <option value="reminder">Interview reminder</option>
+                            <option value="followup">Interview follow-up</option>
+                            <option value="status">Application status update</option>
+                        </select>
+                        <label for="messageLanguage">Language</label>
+                        <select id="messageLanguage">
+                            <option value="en">English</option>
+                            <option value="hinglish">Hinglish</option>
+                        </select>
+                        <label for="messageChannel">Channel</label>
+                        <select id="messageChannel">
+                            <option>Email</option>
+                            <option>WhatsApp</option>
+                        </select>
+                        <button class="secondary-btn" id="generateMessage">Generate draft</button>
+                    </section>
+                    <section class="panel message-preview-panel">
+                        <div class="panel-heading">
+                            <div>
+                                <h2>Message preview</h2>
+                                <p>Editable draft · Not sent</p>
+                            </div><span class="status review">Draft</span>
+                        </div>
+                        <textarea id="messagePreview" class="message-preview" rows="10" aria-label="Candidate message preview" placeholder="Choose a candidate and template, then generate a draft."></textarea>
+                        <div class="message-actions"><button class="primary-btn" id="approveMessage">Approve demo message</button><button class="secondary-btn" id="copyMessage">Copy draft</button></div>
+                        <p class="form-note">The prototype only prepares and copies text. Actual email / WhatsApp delivery, consent checks and delivery status belong in the backend.</p>
+                    </section>
+                </div>
+                <section class="panel table-panel">
+                    <div class="panel-heading">
+                        <div>
+                            <h2>Communication principles</h2>
+                            <p>Keep candidate experience clear, accessible and respectful.</p>
+                        </div>
+                    </div>
+                    <div class="principle-grid">
+                        <div><b>01 · Timely updates</b>
+                            <p>Acknowledge applications and avoid leaving candidates without status information.</p>
+                        </div>
+                        <div><b>02 · Mobile-first language</b>
+                            <p>Keep messages concise and easy to read on a phone. Offer English and Hinglish drafts.</p>
+                        </div>
+                        <div><b>03 · Recruiter approval</b>
+                            <p>AI can draft and suggest follow-ups, but a recruiter approves messages before delivery.</p>
+                        </div>
+                        <div><b>04 · Communication history</b>
+                            <p>The backend will record channel, timestamp, delivery status and the approving recruiter.</p>
+                        </div>
+                    </div>
+                </section>
+            </section>
+
+            <section class="page" id="page-activity">
+                <div class="page-heading">
+                    <div>
+                        <div class="eyebrow">GOVERNANCE / ACCOUNTABILITY</div>
+                        <h1>Activity log</h1>
+                        <p>A transparent record of AI suggestions and recruiter actions.</p>
+                    </div><button class="secondary-btn" id="clearLog">Reset demo log</button>
+                </div>
+                <div class="panel table-panel">
+                    <div class="table-toolbar"><b>Recent activity</b><span class="table-privacy">⬡ Demo audit trail</span></div>
+                    <div id="activityTable"></div>
+                </div>
+            </section>
+            <footer class="footer">Zorpa AI Recruiter Copilot <span>Prototype · Demo data · Not connected to live candidate records</span></footer>
+        </main>
+    </div>
+
+    <div class="modal-backdrop" id="candidateModal">
+        <div class="modal"><button class="modal-close" id="closeModal">×</button>
+            <div id="modalContent"></div>
+        </div>
+    </div>
+    <div class="toast" id="toast"></div>
+    <script src="js/data.js"></script>
+    <script src="js/app.js"></script>
+</body>
+
+</html>
